@@ -1,25 +1,25 @@
 # Log Monitoring API
 
-Proyecto de simulación de múltiples microservicios enviando logs a una API centralizada construida con FastAPI y SQLAlchemy.
+A project that simulates multiple microservices sending logs to a centralized API built with FastAPI and SQLAlchemy.
 
 ## Features
 
-- Autenticación por token
-- Persistencia en SQLite
-- Filtros por rango de fechas
-- Simulación de múltiples servicios
-- Arquitectura modular
+* Token-based authentication
+* SQLite data persistence
+* Date range filtering
+* Multiple service simulation
+* Modular architecture
 
-## Stack
+## Tech Stack
 
-- FastAPI
-- SQLAlchemy
-- SQLite
-- Python
+* FastAPI
+* SQLAlchemy
+* SQLite
+* Python
 
-## Cómo ejecutar
+## How to Run
 
-1. Crear entorno virtual
-2. Instalar dependencias
-3. Ejecutar servidor
-4. Ejecutar servicios fake
+1. Create a virtual environment
+2. Install dependencies
+3. Start the API server
+4. Run the mock services
